@@ -4,7 +4,7 @@ A practical guide to Docker with hands-on examples.
 
 ## Files
 
-- **Dockerfile** — Main Dockerfile for app.py (with environment variable support)
+- **app/Dockerfile** — Main Dockerfile for app.py (with environment variable support)
 - **Dockerfile_Module2** — Alternative Dockerfile for main.py
 - **app.py** — Simple Python app that reads APP_NAME environment variable
 - **main.py** — Simple Python app that prints 1-5 and a greeting
@@ -14,7 +14,7 @@ A practical guide to Docker with hands-on examples.
 
 ### Build the image
 ```bash
-docker build -f Dockerfile -t myapp:1.0 .
+docker build -f app/Dockerfile -t myapp:1.0 .
 ```
 
 ### Run with environment variable
